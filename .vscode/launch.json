@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "pwa-chrome",
+            "request": "launch",
+            "name": "Launch gemini_theorycrafter.html",
+            "url": "file://${workspaceFolder}/gemini_theorycrafter.html",
+            "runtimeArgs": [
+                "--allow-file-access-from-files"
+            ],
+            "sourceMaps": false
+        }
+    ]
+}
